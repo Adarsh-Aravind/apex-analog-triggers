@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller build output (rebuild with build.ps1)
+build/
+dist/
+*.spec
+build.log
+
+# Local runtime files
+config.json
+error.log
+
+# Probe recordings
+tools/*.json
